@@ -1,0 +1,76 @@
+dialogue_id,method,response,accuracy,token_f1,memory_contains_fact,memory_tokens,retrieval_hit
+dlg_01,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,28,
+dlg_01,Summarization_every_4,You mentioned that birthday is Feb 14.,1,0.6666666666666666,1,25,
+dlg_01,Retrieval_top_4,You mentioned that birthday is Feb 14.,1,0.6666666666666666,1,19,1
+dlg_02,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,26,
+dlg_02,Summarization_every_4,You mentioned that pet is dog.,0,0.5714285714285715,1,25,
+dlg_02,Retrieval_top_4,You mentioned that pet is dog.,0,0.5714285714285715,1,19,1
+dlg_03,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,26,
+dlg_03,Summarization_every_4,You mentioned that favorite color is orange.,1,0.6666666666666666,1,27,
+dlg_03,Retrieval_top_4,You mentioned that favorite color is orange.,1,0.6666666666666666,1,19,1
+dlg_04,SlidingWindow_6,You mentioned that favorite food is pasta.,1,0.6666666666666666,1,25,
+dlg_04,Summarization_every_4,You mentioned that favorite food is pasta.,1,0.6666666666666666,1,21,
+dlg_04,Retrieval_top_4,You mentioned that favorite food is pasta.,1,0.6666666666666666,1,21,1
+dlg_05,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,29,
+dlg_05,Summarization_every_4,You mentioned that favorite color is red.,1,0.6666666666666666,1,26,
+dlg_05,Retrieval_top_4,You mentioned that favorite color is red.,1,0.6666666666666666,1,20,1
+dlg_06,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,30,
+dlg_06,Summarization_every_4,You mentioned that favorite color is blue.,1,0.6666666666666666,1,30,
+dlg_06,Retrieval_top_4,You mentioned that favorite color is blue.,1,0.6666666666666666,1,20,1
+dlg_07,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.375,0,26,
+dlg_07,Summarization_every_4,You mentioned that allergic to (?P<fact>[^\.!?]+) is (.,0,0.42857142857142855,1,25,
+dlg_07,Retrieval_top_4,You mentioned that allergic to (?P<fact>[^\.!?]+) is dairy.,0,0.5333333333333333,1,16,1
+dlg_08,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.375,0,28,
+dlg_08,Summarization_every_4,You mentioned that allergic to (?P<fact>[^\.!?]+) is (.,0,0.42857142857142855,1,25,
+dlg_08,Retrieval_top_4,You mentioned that allergic to (?P<fact>[^\.!?]+) is peanuts.,0,0.5333333333333333,1,19,1
+dlg_09,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.25,0,26,
+dlg_09,Summarization_every_4,You mentioned that live in (?P<fact>[^\.!?]+) is (.,0,0.42857142857142855,1,25,
+dlg_09,Retrieval_top_4,You mentioned that live in (?P<fact>[^\.!?]+) is Paris.,0,0.5333333333333333,1,16,1
+dlg_10,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.25,0,28,
+dlg_10,Summarization_every_4,You mentioned that live in (?P<fact>[^\.!?]+) is (.,0,0.42857142857142855,1,23,
+dlg_10,Retrieval_top_4,You mentioned that live in (?P<fact>[^\.!?]+) is Berlin.,0,0.5333333333333333,1,25,1
+dlg_11,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,31,
+dlg_11,Summarization_every_4,You mentioned that pet is dog.,0,0.5714285714285715,1,31,
+dlg_11,Retrieval_top_4,You mentioned that pet is dog.,0,0.5714285714285715,1,26,1
+dlg_12,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,24,
+dlg_12,Summarization_every_4,You mentioned that pet is cat.,0,0.5714285714285715,1,28,
+dlg_12,Retrieval_top_4,You mentioned that pet is cat.,0,0.5714285714285715,1,21,1
+dlg_13,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,29,
+dlg_13,Summarization_every_4,You mentioned that favorite color is orange.,1,0.6666666666666666,1,32,
+dlg_13,Retrieval_top_4,You mentioned that favorite color is orange.,1,0.6666666666666666,1,20,1
+dlg_14,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,26,
+dlg_14,Summarization_every_4,You mentioned that favorite color is orange.,1,0.6666666666666666,1,21,
+dlg_14,Retrieval_top_4,You mentioned that favorite color is orange.,1,0.6666666666666666,1,20,1
+dlg_15,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,29,
+dlg_15,Summarization_every_4,You mentioned that favorite color is blue.,1,0.6666666666666666,1,30,
+dlg_15,Retrieval_top_4,You mentioned that favorite color is blue.,1,0.6666666666666666,1,20,1
+dlg_16,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,29,
+dlg_16,Summarization_every_4,You mentioned that favorite color is blue.,1,0.6666666666666666,1,31,
+dlg_16,Retrieval_top_4,You mentioned that favorite color is blue.,1,0.6666666666666666,1,20,1
+dlg_17,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,28,
+dlg_17,Summarization_every_4,You mentioned that favorite color is green.,1,0.6666666666666666,1,26,
+dlg_17,Retrieval_top_4,You mentioned that favorite color is green.,1,0.6666666666666666,1,20,1
+dlg_18,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,28,
+dlg_18,Summarization_every_4,You mentioned that favorite color is teal.,1,0.6666666666666666,1,24,
+dlg_18,Retrieval_top_4,You mentioned that favorite color is teal.,1,0.6666666666666666,1,22,1
+dlg_19,SlidingWindow_6,You mentioned that pet is cat.,0,0.5714285714285715,1,25,
+dlg_19,Summarization_every_4,You mentioned that pet is cat.,0,0.5714285714285715,1,19,
+dlg_19,Retrieval_top_4,You mentioned that pet is cat.,0,0.5714285714285715,1,22,1
+dlg_20,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,28,
+dlg_20,Summarization_every_4,You mentioned that favorite food is tacos.,1,0.6666666666666666,1,29,
+dlg_20,Retrieval_top_4,You mentioned that favorite food is tacos.,1,0.6666666666666666,1,24,1
+dlg_21,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,28,
+dlg_21,Summarization_every_4,You mentioned that favorite food is pasta.,1,0.6666666666666666,1,26,
+dlg_21,Retrieval_top_4,You mentioned that favorite food is pasta.,1,0.6666666666666666,1,20,1
+dlg_22,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,25,
+dlg_22,Summarization_every_4,You mentioned that birthday is Feb 14.,1,0.6666666666666666,1,21,
+dlg_22,Retrieval_top_4,You mentioned that birthday is Feb 14.,1,0.6666666666666666,1,18,1
+dlg_23,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,27,
+dlg_23,Summarization_every_4,You mentioned that birthday is May 9.,1,0.6666666666666666,1,30,
+dlg_23,Retrieval_top_4,You mentioned that birthday is May 9.,1,0.6666666666666666,1,23,1
+dlg_24,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.25,0,30,
+dlg_24,Summarization_every_4,You mentioned that live in (?P<fact>[^\.!?]+) is (.,0,0.42857142857142855,1,24,
+dlg_24,Retrieval_top_4,You mentioned that live in (?P<fact>[^\.!?]+) is Berlin.,0,0.5333333333333333,1,25,1
+dlg_25,SlidingWindow_6,"I'm not sure, you might need to remind me.",0,0.23529411764705882,0,26,
+dlg_25,Summarization_every_4,You mentioned that favorite color is red.,1,0.6666666666666666,1,31,
+dlg_25,Retrieval_top_4,You mentioned that favorite color is red.,1,0.6666666666666666,1,20,1
