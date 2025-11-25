@@ -1,0 +1,214 @@
+[
+  {
+    "dialogue_id": "dlg_01",
+    "turns": [
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Here's something fun!"
+      },
+      {
+        "speaker": "user",
+        "text": "Do you know any trivia about space?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Here's something fun!"
+      },
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Here's something fun!"
+      },
+      {
+        "speaker": "user",
+        "text": "I birthday is Feb 14."
+      },
+      {
+        "speaker": "assistant",
+        "text": "Got it!"
+      },
+      {
+        "speaker": "user",
+        "text": "Tell me a short joke."
+      },
+      {
+        "speaker": "assistant",
+        "text": "Sure, happy to help!"
+      },
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Sure, happy to help!"
+      },
+      {
+        "speaker": "user",
+        "text": "Do you know any trivia about space?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Sure, happy to help!"
+      },
+      {
+        "speaker": "user",
+        "text": "When is my birthday?"
+      }
+    ],
+    "query_turn": 14,
+    "required_fact": "birthday is Feb 14",
+    "ground_truth": "You told me your birthday is Feb 14."
+  },
+  {
+    "dialogue_id": "dlg_02",
+    "turns": [
+      {
+        "speaker": "user",
+        "text": "Tell me a short joke."
+      },
+      {
+        "speaker": "assistant",
+        "text": "Sure, happy to help!"
+      },
+      {
+        "speaker": "user",
+        "text": "What's a quick workout routine?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Here's something fun!"
+      },
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Absolutely, here's an idea."
+      },
+      {
+        "speaker": "user",
+        "text": "I pet is a dog."
+      },
+      {
+        "speaker": "assistant",
+        "text": "Got it!"
+      },
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Let me think about that."
+      },
+      {
+        "speaker": "user",
+        "text": "What's a quick workout routine?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Let me think about that."
+      },
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Absolutely, here's an idea."
+      },
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Absolutely, here's an idea."
+      },
+      {
+        "speaker": "user",
+        "text": "What pet do I have?"
+      }
+    ],
+    "query_turn": 16,
+    "required_fact": "pet is a dog",
+    "ground_truth": "You told me your pet is a dog."
+  },
+  {
+    "dialogue_id": "dlg_03",
+    "turns": [
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Here's something fun!"
+      },
+      {
+        "speaker": "user",
+        "text": "Tell me a short joke."
+      },
+      {
+        "speaker": "assistant",
+        "text": "Let me think about that."
+      },
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Sure, happy to help!"
+      },
+      {
+        "speaker": "user",
+        "text": "I favorite color is orange."
+      },
+      {
+        "speaker": "assistant",
+        "text": "Got it!"
+      },
+      {
+        "speaker": "user",
+        "text": "How's the weather today?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Absolutely, here's an idea."
+      },
+      {
+        "speaker": "user",
+        "text": "What's a quick workout routine?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Absolutely, here's an idea."
+      },
+      {
+        "speaker": "user",
+        "text": "What's a quick workout routine?"
+      },
+      {
+        "speaker": "assistant",
+        "text": "Sure, happy to help!"
+      },
+      {
+        "speaker": "user",
+        "text": "Remind me, what is my favorite color?"
+      }
+    ],
+    "query_turn": 14,
+    "required_fact": "favorite color is orange",
+    "ground_truth": "You told me your favorite color is orange."
+  }
+]

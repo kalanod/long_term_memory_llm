@@ -1,0 +1,4 @@
+method,accuracy,token_f1,memory_contains_fact,memory_tokens
+SlidingWindow_6,0.040,0.279,0.080,27.4
+Summarization_every_4,0.640,0.604,1.000,26.2
+Retrieval_top_4,0.640,0.625,1.000,20.6
